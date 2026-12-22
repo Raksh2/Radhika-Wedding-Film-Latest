@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    min-height: 100%;
+  }
+  html {
+    background: #000;
+  }
+  body {
+    @apply bg-black font-sans font-light text-ink antialiased;
+    overflow: hidden;
+  }
+  ::selection {
+    background: #1c1b1a;
+    color: #fff;
+  }
+  :focus-visible {
+    outline: 1px solid currentColor;
+    outline-offset: 4px;
+  }
+}
+
+@layer components {
+  .display {
+    @apply font-serif font-light uppercase;
+    letter-spacing: 0.22em;
+  }
+  .eyebrow {
+    @apply font-sans text-[0.7rem] uppercase text-stone;
+    letter-spacing: 0.4em;
+  }
+  .btn-light {
+    @apply inline-block border border-white/70 px-9 py-3.5 font-sans text-[0.72rem] uppercase text-white transition-colors duration-500 hover:bg-white hover:text-panel;
+    letter-spacing: 0.3em;
+  }
+  .btn-outline {
+    @apply inline-block border border-ink px-9 py-3.5 font-sans text-[0.72rem] uppercase transition-colors duration-500 hover:bg-ink hover:text-white;
+    letter-spacing: 0.3em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

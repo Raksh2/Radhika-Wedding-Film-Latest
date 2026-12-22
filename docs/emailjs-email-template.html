@@ -1,0 +1,43 @@
+<!-- Paste this into the EmailJS template editor (Content > Edit Content > "Code Editor" / HTML). -->
+<div style="margin:0;padding:24px;background:#f6f4f1;font-family:Arial,Helvetica,sans-serif;color:#1c1b1a;">
+  <div style="max-width:620px;margin:0 auto;background:#ffffff;border:1px solid #e3dfd8;">
+    <div style="padding:22px 28px;border-bottom:1px solid #e3dfd8;">
+      <div style="font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#7c776f;">Radhika Wedding Films</div>
+      <div style="margin-top:8px;font-size:22px;color:#1c1b1a;">New Wedding Inquiry</div>
+    </div>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;">
+      <tr>
+        <td style="padding:14px 28px;width:150px;border-bottom:1px solid #eee9e1;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#7c776f;vertical-align:top;">Full Name</td>
+        <td style="padding:14px 28px 14px 0;border-bottom:1px solid #eee9e1;font-size:16px;vertical-align:top;">{{full_name}}</td>
+      </tr>
+      <tr>
+        <td style="padding:14px 28px;border-bottom:1px solid #eee9e1;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#7c776f;vertical-align:top;">Email Address</td>
+        <td style="padding:14px 28px 14px 0;border-bottom:1px solid #eee9e1;font-size:16px;vertical-align:top;">{{email}}</td>
+      </tr>
+      <tr>
+        <td style="padding:14px 28px;border-bottom:1px solid #eee9e1;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#7c776f;vertical-align:top;">Mobile Number</td>
+        <td style="padding:14px 28px 14px 0;border-bottom:1px solid #eee9e1;font-size:16px;vertical-align:top;">{{mobile}}</td>
+      </tr>
+      <tr>
+        <td style="padding:14px 28px;border-bottom:1px solid #eee9e1;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#7c776f;vertical-align:top;">Event Type</td>
+        <td style="padding:14px 28px 14px 0;border-bottom:1px solid #eee9e1;font-size:16px;vertical-align:top;">{{event_type}}</td>
+      </tr>
+      <tr>
+        <td style="padding:14px 28px;border-bottom:1px solid #eee9e1;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#7c776f;vertical-align:top;">Event Date</td>
+        <td style="padding:14px 28px 14px 0;border-bottom:1px solid #eee9e1;font-size:16px;vertical-align:top;">{{event_date}}</td>
+      </tr>
+      <tr>
+        <td style="padding:14px 28px;border-bottom:1px solid #eee9e1;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#7c776f;vertical-align:top;">Event Location</td>
+        <td style="padding:14px 28px 14px 0;border-bottom:1px solid #eee9e1;font-size:16px;vertical-align:top;">{{event_location}}</td>
+      </tr>
+      <tr>
+        <td style="padding:14px 28px;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#7c776f;vertical-align:top;">Message</td>
+        <td style="padding:14px 28px 14px 0;font-size:16px;line-height:1.6;vertical-align:top;white-space:pre-wrap;">{{message}}</td>
+      </tr>
+    </table>
+    <div style="padding:16px 28px;background:#faf8f5;border-top:1px solid #e3dfd8;font-size:13px;color:#7c776f;line-height:1.6;">
+      Received: {{submitted_at}}<br>
+      Press <b>Reply</b> to answer {{full_name}} directly. The reply goes to {{email}}.
+    </div>
+  </div>
+</div>
